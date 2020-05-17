@@ -21,7 +21,7 @@
 - **Description present**  
   Checks if ``description`` present.
 - **Description valid**  
-    Checks if ``description``' values are valid.
+    Checks if ``description``'s values are valid.
   - **Language en must present**  
     Checks if the English description present, since it's required.
   - **Language ``language code`` valid**  
