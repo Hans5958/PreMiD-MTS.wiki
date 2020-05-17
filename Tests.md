@@ -57,7 +57,9 @@
 - **Tags present**  
   Checks if ``tags`` present.
 - **Tags present**  
-  Checks if ``tags``'s is an array.
+  Checks if ``tags``'s values are valid.
+    - **Tag ``tag`` valid**
+      Checks if a tag only consists of lowercase characters, underscore, numbers, and CJK characters.
 - **Category present**  
   Checks if ``category`` present.
 - **Category valid**  
